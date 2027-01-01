@@ -1,0 +1,10 @@
+# Ignore everything in the root directory
+/*
+
+# Keep .gitignore itself
+!.gitignore
+
+# Un-ignore only the specific files you want
+!framework.c
+!fields.cfg
+!menu.cfg
