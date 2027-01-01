@@ -1,10 +1,11 @@
 # Ignore everything in the root directory
 /*
 
-# Keep .gitignore itself
+#.gitignore itself
 !.gitignore
 
-# Un-ignore only the specific files you want
+# Un-ignore
 !framework.c
 !fields.cfg
 !menu.cfg
+!README.md
